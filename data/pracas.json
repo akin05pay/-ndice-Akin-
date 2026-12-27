@@ -1,0 +1,518 @@
+{
+  "versao": "pracas-v0-2026-12-27",
+  "descricao": "Registro estrutural de pracas v0: capitais das 27 UFs e polos agro regionais. ESTRUTURA apenas, sem nenhum dado de preco. Polos marcados 'a validar' precisam de confirmacao do Leo e da rede real (existencia de CEASA/atacado/cooperativa, calendario, fuso) antes de virarem celula publicavel.",
+  "total_pracas": 48,
+  "tipos_fonte_por_elo": {
+    "E1": [
+      "produtor",
+      "extrativista",
+      "agricultor_familiar"
+    ],
+    "E2": [
+      "cooperativa",
+      "associacao",
+      "beneficiador",
+      "atravessador"
+    ],
+    "E3": [
+      "atacadista",
+      "boxista_ceasa",
+      "distribuidor",
+      "boletim_publico"
+    ],
+    "E4": [
+      "industria",
+      "fecularia",
+      "laticinio",
+      "processador"
+    ],
+    "E5": [
+      "supermercado",
+      "feira",
+      "varejao",
+      "coleta_propria"
+    ]
+  },
+  "pracas": [
+    {
+      "codigo": "rio-branco-ac",
+      "nome": "Rio Branco",
+      "municipio": "Rio Branco",
+      "uf": "AC",
+      "regiao": "Norte",
+      "tipo": "capital",
+      "justificativa": "capital da UF; ponto de coleta estadual",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "macapa-ap",
+      "nome": "Macapá",
+      "municipio": "Macapá",
+      "uf": "AP",
+      "regiao": "Norte",
+      "tipo": "capital",
+      "justificativa": "capital; açaí e extrativismo",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "manaus-am",
+      "nome": "Manaus",
+      "municipio": "Manaus",
+      "uf": "AM",
+      "regiao": "Norte",
+      "tipo": "capital",
+      "justificativa": "capital; grande centro consumidor do Norte",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "belem-pa",
+      "nome": "Belém",
+      "municipio": "Belém",
+      "uf": "PA",
+      "regiao": "Norte",
+      "tipo": "capital",
+      "justificativa": "capital; foco açaí, feiras e atacado",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "abaetetuba-pa",
+      "nome": "Abaetetuba",
+      "municipio": "Abaetetuba",
+      "uf": "PA",
+      "regiao": "Norte",
+      "tipo": "polo_extrativo",
+      "justificativa": "polo de açaí no Baixo Tocantins (a validar com a rede)",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "porto-velho-ro",
+      "nome": "Porto Velho",
+      "municipio": "Porto Velho",
+      "uf": "RO",
+      "regiao": "Norte",
+      "tipo": "capital",
+      "justificativa": "capital da UF",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "boa-vista-rr",
+      "nome": "Boa Vista",
+      "municipio": "Boa Vista",
+      "uf": "RR",
+      "regiao": "Norte",
+      "tipo": "capital",
+      "justificativa": "capital da UF",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "palmas-to",
+      "nome": "Palmas",
+      "municipio": "Palmas",
+      "uf": "TO",
+      "regiao": "Norte",
+      "tipo": "capital",
+      "justificativa": "capital da UF",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "araguaina-to",
+      "nome": "Araguaína",
+      "municipio": "Araguaína",
+      "uf": "TO",
+      "regiao": "Norte",
+      "tipo": "polo_agro",
+      "justificativa": "polo pecuário do norte do TO (a validar)",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "maceio-al",
+      "nome": "Maceió",
+      "municipio": "Maceió",
+      "uf": "AL",
+      "regiao": "Nordeste",
+      "tipo": "capital",
+      "justificativa": "capital da UF",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "salvador-ba",
+      "nome": "Salvador",
+      "municipio": "Salvador",
+      "uf": "BA",
+      "regiao": "Nordeste",
+      "tipo": "capital",
+      "justificativa": "capital; atacado e varejo",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "barreiras-ba",
+      "nome": "Barreiras",
+      "municipio": "Barreiras",
+      "uf": "BA",
+      "regiao": "Nordeste",
+      "tipo": "polo_agro",
+      "justificativa": "polo de grãos do oeste baiano (a validar)",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "juazeiro-ba",
+      "nome": "Juazeiro",
+      "municipio": "Juazeiro",
+      "uf": "BA",
+      "regiao": "Nordeste",
+      "tipo": "polo_agro",
+      "justificativa": "fruticultura irrigada do São Francisco (a validar)",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "fortaleza-ce",
+      "nome": "Fortaleza",
+      "municipio": "Fortaleza",
+      "uf": "CE",
+      "regiao": "Nordeste",
+      "tipo": "capital",
+      "justificativa": "capital; atacado e varejo",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "juazeiro-do-norte-ce",
+      "nome": "Juazeiro do Norte",
+      "municipio": "Juazeiro do Norte",
+      "uf": "CE",
+      "regiao": "Nordeste",
+      "tipo": "polo_regional",
+      "justificativa": "polo do Cariri (a validar)",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "sao-luis-ma",
+      "nome": "São Luís",
+      "municipio": "São Luís",
+      "uf": "MA",
+      "regiao": "Nordeste",
+      "tipo": "capital",
+      "justificativa": "capital; porto",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "imperatriz-ma",
+      "nome": "Imperatriz",
+      "municipio": "Imperatriz",
+      "uf": "MA",
+      "regiao": "Nordeste",
+      "tipo": "polo_regional",
+      "justificativa": "polo do sul do MA (a validar)",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "joao-pessoa-pb",
+      "nome": "João Pessoa",
+      "municipio": "João Pessoa",
+      "uf": "PB",
+      "regiao": "Nordeste",
+      "tipo": "capital",
+      "justificativa": "capital da UF",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "campina-grande-pb",
+      "nome": "Campina Grande",
+      "municipio": "Campina Grande",
+      "uf": "PB",
+      "regiao": "Nordeste",
+      "tipo": "polo_regional",
+      "justificativa": "polo do agreste paraibano (a validar)",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "recife-pe",
+      "nome": "Recife",
+      "municipio": "Recife",
+      "uf": "PE",
+      "regiao": "Nordeste",
+      "tipo": "capital",
+      "justificativa": "capital; atacado e varejo",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "petrolina-pe",
+      "nome": "Petrolina",
+      "municipio": "Petrolina",
+      "uf": "PE",
+      "regiao": "Nordeste",
+      "tipo": "polo_agro",
+      "justificativa": "fruticultura irrigada do São Francisco (a validar)",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "teresina-pi",
+      "nome": "Teresina",
+      "municipio": "Teresina",
+      "uf": "PI",
+      "regiao": "Nordeste",
+      "tipo": "capital",
+      "justificativa": "capital da UF",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "picos-pi",
+      "nome": "Picos",
+      "municipio": "Picos",
+      "uf": "PI",
+      "regiao": "Nordeste",
+      "tipo": "polo_regional",
+      "justificativa": "polo do semiárido piauiense (a validar)",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "natal-rn",
+      "nome": "Natal",
+      "municipio": "Natal",
+      "uf": "RN",
+      "regiao": "Nordeste",
+      "tipo": "capital",
+      "justificativa": "capital da UF",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "mossoro-rn",
+      "nome": "Mossoró",
+      "municipio": "Mossoró",
+      "uf": "RN",
+      "regiao": "Nordeste",
+      "tipo": "polo_agro",
+      "justificativa": "fruticultura do oeste potiguar (a validar)",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "aracaju-se",
+      "nome": "Aracaju",
+      "municipio": "Aracaju",
+      "uf": "SE",
+      "regiao": "Nordeste",
+      "tipo": "capital",
+      "justificativa": "capital da UF",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "brasilia-df",
+      "nome": "Brasília",
+      "municipio": "Brasília",
+      "uf": "DF",
+      "regiao": "Centro-Oeste",
+      "tipo": "capital",
+      "justificativa": "capital federal; atacado e varejo",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "goiania-go",
+      "nome": "Goiânia",
+      "municipio": "Goiânia",
+      "uf": "GO",
+      "regiao": "Centro-Oeste",
+      "tipo": "capital",
+      "justificativa": "capital; atacado",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "rio-verde-go",
+      "nome": "Rio Verde",
+      "municipio": "Rio Verde",
+      "uf": "GO",
+      "regiao": "Centro-Oeste",
+      "tipo": "polo_agro",
+      "justificativa": "polo de grãos e proteína do sudoeste goiano (a validar)",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "cuiaba-mt",
+      "nome": "Cuiabá",
+      "municipio": "Cuiabá",
+      "uf": "MT",
+      "regiao": "Centro-Oeste",
+      "tipo": "capital",
+      "justificativa": "capital da UF",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "sorriso-mt",
+      "nome": "Sorriso",
+      "municipio": "Sorriso",
+      "uf": "MT",
+      "regiao": "Centro-Oeste",
+      "tipo": "polo_agro",
+      "justificativa": "polo de grãos do médio-norte de MT (a validar)",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "rondonopolis-mt",
+      "nome": "Rondonópolis",
+      "municipio": "Rondonópolis",
+      "uf": "MT",
+      "regiao": "Centro-Oeste",
+      "tipo": "polo_agro",
+      "justificativa": "polo logístico e de grãos do sul de MT (a validar)",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "campo-grande-ms",
+      "nome": "Campo Grande",
+      "municipio": "Campo Grande",
+      "uf": "MS",
+      "regiao": "Centro-Oeste",
+      "tipo": "capital",
+      "justificativa": "capital da UF",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "dourados-ms",
+      "nome": "Dourados",
+      "municipio": "Dourados",
+      "uf": "MS",
+      "regiao": "Centro-Oeste",
+      "tipo": "polo_agro",
+      "justificativa": "polo de grãos do sul de MS (a validar)",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "vitoria-es",
+      "nome": "Vitória",
+      "municipio": "Vitória",
+      "uf": "ES",
+      "regiao": "Sudeste",
+      "tipo": "capital",
+      "justificativa": "capital; porto",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "belo-horizonte-mg",
+      "nome": "Belo Horizonte",
+      "municipio": "Belo Horizonte",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "tipo": "capital",
+      "justificativa": "capital; atacado",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "uberlandia-mg",
+      "nome": "Uberlândia",
+      "municipio": "Uberlândia",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "tipo": "polo_agro",
+      "justificativa": "polo do Triângulo Mineiro (a validar)",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "rio-de-janeiro-rj",
+      "nome": "Rio de Janeiro",
+      "municipio": "Rio de Janeiro",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "tipo": "capital",
+      "justificativa": "capital; atacado e varejo",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "sao-paulo-sp",
+      "nome": "São Paulo",
+      "municipio": "São Paulo",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "tipo": "capital",
+      "justificativa": "capital; maior atacado do país",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "campinas-sp",
+      "nome": "Campinas",
+      "municipio": "Campinas",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "tipo": "polo_regional",
+      "justificativa": "polo do interior paulista (a validar)",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "ribeirao-preto-sp",
+      "nome": "Ribeirão Preto",
+      "municipio": "Ribeirão Preto",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "tipo": "polo_agro",
+      "justificativa": "polo agroindustrial paulista (a validar)",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "curitiba-pr",
+      "nome": "Curitiba",
+      "municipio": "Curitiba",
+      "uf": "PR",
+      "regiao": "Sul",
+      "tipo": "capital",
+      "justificativa": "capital; atacado",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "cascavel-pr",
+      "nome": "Cascavel",
+      "municipio": "Cascavel",
+      "uf": "PR",
+      "regiao": "Sul",
+      "tipo": "polo_agro",
+      "justificativa": "polo de grãos e proteína do oeste do PR (a validar)",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "londrina-pr",
+      "nome": "Londrina",
+      "municipio": "Londrina",
+      "uf": "PR",
+      "regiao": "Sul",
+      "tipo": "polo_agro",
+      "justificativa": "polo do norte do PR (a validar)",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "porto-alegre-rs",
+      "nome": "Porto Alegre",
+      "municipio": "Porto Alegre",
+      "uf": "RS",
+      "regiao": "Sul",
+      "tipo": "capital",
+      "justificativa": "capital; atacado",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "passo-fundo-rs",
+      "nome": "Passo Fundo",
+      "municipio": "Passo Fundo",
+      "uf": "RS",
+      "regiao": "Sul",
+      "tipo": "polo_agro",
+      "justificativa": "polo de grãos do norte do RS (a validar)",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "florianopolis-sc",
+      "nome": "Florianópolis",
+      "municipio": "Florianópolis",
+      "uf": "SC",
+      "regiao": "Sul",
+      "tipo": "capital",
+      "justificativa": "capital da UF",
+      "status": "estrutura_a_validar_rede_real"
+    },
+    {
+      "codigo": "chapeco-sc",
+      "nome": "Chapecó",
+      "municipio": "Chapecó",
+      "uf": "SC",
+      "regiao": "Sul",
+      "tipo": "polo_agro",
+      "justificativa": "polo de proteína do oeste catarinense (a validar)",
+      "status": "estrutura_a_validar_rede_real"
+    }
+  ]
+}

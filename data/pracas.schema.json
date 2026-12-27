@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Registro de pracas do Indice AKIN v0",
+  "type": "object",
+  "required": [
+    "versao",
+    "descricao",
+    "total_pracas",
+    "tipos_fonte_por_elo",
+    "pracas"
+  ],
+  "properties": {
+    "versao": {
+      "type": "string"
+    },
+    "descricao": {
+      "type": "string"
+    },
+    "total_pracas": {
+      "type": "integer",
+      "minimum": 27
+    },
+    "tipos_fonte_por_elo": {
+      "type": "object",
+      "required": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 1
+      }
+    },
+    "pracas": {
+      "type": "array",
+      "minItems": 27,
+      "items": {
+        "type": "object",
+        "required": [
+          "codigo",
+          "nome",
+          "municipio",
+          "uf",
+          "regiao",
+          "tipo",
+          "justificativa",
+          "status"
+        ],
+        "properties": {
+          "codigo": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "nome": {
+            "type": "string"
+          },
+          "municipio": {
+            "type": "string"
+          },
+          "uf": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$"
+          },
+          "regiao": {
+            "enum": [
+              "Norte",
+              "Nordeste",
+              "Centro-Oeste",
+              "Sudeste",
+              "Sul"
+            ]
+          },
+          "tipo": {
+            "enum": [
+              "capital",
+              "polo_agro",
+              "polo_regional",
+              "polo_extrativo"
+            ]
+          },
+          "justificativa": {
+            "type": "string"
+          },
+          "status": {
+            "const": "estrutura_a_validar_rede_real"
+          }
+        }
+      }
+    }
+  }
+}
