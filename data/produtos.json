@@ -1,0 +1,1797 @@
+{
+  "versao": "0.1.0",
+  "gerado_em": "2026-12-26",
+  "descricao": "Cadastro-mestre dos 92 produtos do Índice AKIN, a partir do catálogo compartilhado por Agroderi-markets (src/lib/products.ts) e Agroderi-marketplace (produtos.json), classificado na taxonomia do Índice.",
+  "fontes": [
+    {
+      "repositorio": "akin05pay/Agroderi-markets",
+      "arquivo": "src/lib/products.ts",
+      "papel": "slugs, nomes pt/en/es e categoria original"
+    },
+    {
+      "repositorio": "akin05pay/Agroderi-marketplace",
+      "arquivo": "produtos.json",
+      "papel": "conferência de slugs e nomes pt (divergências viraram aliases)"
+    }
+  ],
+  "total_produtos": 92,
+  "produtos": [
+    {
+      "slug": "tomate",
+      "nomes": {
+        "pt": "Tomate",
+        "en": "Tomato",
+        "es": "Tomate"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "legumes",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": true,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [
+        "tomate de mesa"
+      ],
+      "categoria_original_fonte": "Legumes e raízes"
+    },
+    {
+      "slug": "batata",
+      "nomes": {
+        "pt": "Batata",
+        "en": "Potato",
+        "es": "Patata"
+      },
+      "categoria_codigo": "RAI",
+      "categoria": "Raízes e tubérculos",
+      "subcategoria": "raízes e tubérculos",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": true,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Legumes e raízes"
+    },
+    {
+      "slug": "cenoura",
+      "nomes": {
+        "pt": "Cenoura",
+        "en": "Carrot",
+        "es": "Zanahoria"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "legumes",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Legumes e raízes"
+    },
+    {
+      "slug": "banana-prata",
+      "nomes": {
+        "pt": "Banana prata",
+        "en": "Prata banana",
+        "es": "Banana prata"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": true,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [
+        "banana",
+        "Banana-prata"
+      ],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "abacate",
+      "nomes": {
+        "pt": "Abacate",
+        "en": "Avocado",
+        "es": "Aguacate"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": true,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "cebola",
+      "nomes": {
+        "pt": "Cebola",
+        "en": "Onion",
+        "es": "Cebolla"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "legumes",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": true,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Legumes e raízes"
+    },
+    {
+      "slug": "manga",
+      "nomes": {
+        "pt": "Manga",
+        "en": "Mango",
+        "es": "Mango"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": true,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "morango",
+      "nomes": {
+        "pt": "Morango",
+        "en": "Strawberry",
+        "es": "Fresa"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "laranja-pera",
+      "nomes": {
+        "pt": "Laranja pera",
+        "en": "Pera orange",
+        "es": "Naranja pera"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [
+        "Laranja-pera"
+      ],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "uva-italia",
+      "nomes": {
+        "pt": "Uva Itália",
+        "en": "Italia grape",
+        "es": "Uva Italia"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "alface",
+      "nomes": {
+        "pt": "Alface",
+        "en": "Lettuce",
+        "es": "Lechuga"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "verduras e flores",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Folhas e flores"
+    },
+    {
+      "slug": "alho",
+      "nomes": {
+        "pt": "Alho",
+        "en": "Garlic",
+        "es": "Ajo"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "legumes",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Legumes e raízes"
+    },
+    {
+      "slug": "abacaxi",
+      "nomes": {
+        "pt": "Abacaxi",
+        "en": "Pineapple",
+        "es": "Piña"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "melancia",
+      "nomes": {
+        "pt": "Melancia",
+        "en": "Watermelon",
+        "es": "Sandía"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "pepino",
+      "nomes": {
+        "pt": "Pepino",
+        "en": "Cucumber",
+        "es": "Pepino"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "legumes",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Legumes e raízes"
+    },
+    {
+      "slug": "beterraba",
+      "nomes": {
+        "pt": "Beterraba",
+        "en": "Beetroot",
+        "es": "Remolacha"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "legumes",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Legumes e raízes"
+    },
+    {
+      "slug": "banana-nanica",
+      "nomes": {
+        "pt": "Banana nanica",
+        "en": "Nanica banana",
+        "es": "Banana nanica"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": true,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [
+        "banana",
+        "Banana-nanica"
+      ],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "coco-verde",
+      "nomes": {
+        "pt": "Coco verde",
+        "en": "Green coconut",
+        "es": "Coco verde"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "goiaba",
+      "nomes": {
+        "pt": "Goiaba",
+        "en": "Guava",
+        "es": "Guayaba"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "limao-tahiti",
+      "nomes": {
+        "pt": "Limão tahiti",
+        "en": "Tahiti lime",
+        "es": "Limón tahití"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [
+        "Limão Tahiti"
+      ],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "maca",
+      "nomes": {
+        "pt": "Maçã",
+        "en": "Apple",
+        "es": "Manzana"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "mamao-formosa",
+      "nomes": {
+        "pt": "Mamão formosa",
+        "en": "Formosa papaya",
+        "es": "Papaya formosa"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "mamao-havai",
+      "nomes": {
+        "pt": "Mamão havaí",
+        "en": "Hawaiian papaya",
+        "es": "Papaya hawaiana"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "maracuja-azedo",
+      "nomes": {
+        "pt": "Maracujá azedo",
+        "en": "Sour passion fruit",
+        "es": "Maracuyá ácido"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "melao-amarelo",
+      "nomes": {
+        "pt": "Melão amarelo",
+        "en": "Yellow melon",
+        "es": "Melón amarillo"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "pera-importada",
+      "nomes": {
+        "pt": "Pera importada",
+        "en": "Imported pear",
+        "es": "Pera importada"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "tangerina",
+      "nomes": {
+        "pt": "Tangerina",
+        "en": "Tangerine",
+        "es": "Mandarina"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "uva-niagara",
+      "nomes": {
+        "pt": "Uva niagara",
+        "en": "Niagara grape",
+        "es": "Uva niágara"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [
+        "Uva Niágara"
+      ],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "acai",
+      "nomes": {
+        "pt": "Açaí",
+        "en": "Açaí",
+        "es": "Açaí"
+      },
+      "categoria_codigo": "EXT",
+      "categoria": "Extrativismo e floresta",
+      "subcategoria": "frutos extrativos",
+      "unidade_canonica": "kg",
+      "status_cotacao": "sem_mercado_formal",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": true,
+      "derivado_de": null,
+      "aliases": [
+        "açaí fruto"
+      ],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "kiwi",
+      "nomes": {
+        "pt": "Kiwi",
+        "en": "Kiwifruit",
+        "es": "Kiwi"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "caqui",
+      "nomes": {
+        "pt": "Caqui",
+        "en": "Persimmon",
+        "es": "Caqui"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "frutas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Frutas"
+    },
+    {
+      "slug": "abobora",
+      "nomes": {
+        "pt": "Abóbora",
+        "en": "Pumpkin",
+        "es": "Calabaza"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "legumes",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Legumes e raízes"
+    },
+    {
+      "slug": "abobrinha",
+      "nomes": {
+        "pt": "Abobrinha",
+        "en": "Zucchini",
+        "es": "Calabacín"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "legumes",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Legumes e raízes"
+    },
+    {
+      "slug": "batata-doce",
+      "nomes": {
+        "pt": "Batata-doce",
+        "en": "Sweet potato",
+        "es": "Batata dulce"
+      },
+      "categoria_codigo": "RAI",
+      "categoria": "Raízes e tubérculos",
+      "subcategoria": "raízes e tubérculos",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Legumes e raízes"
+    },
+    {
+      "slug": "berinjela",
+      "nomes": {
+        "pt": "Berinjela",
+        "en": "Eggplant",
+        "es": "Berenjena"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "legumes",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Legumes e raízes"
+    },
+    {
+      "slug": "cara",
+      "nomes": {
+        "pt": "Cará",
+        "en": "Greater yam",
+        "es": "Ñame grande"
+      },
+      "categoria_codigo": "RAI",
+      "categoria": "Raízes e tubérculos",
+      "subcategoria": "raízes e tubérculos",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Legumes e raízes"
+    },
+    {
+      "slug": "chuchu",
+      "nomes": {
+        "pt": "Chuchu",
+        "en": "Chayote",
+        "es": "Chayote"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "legumes",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Legumes e raízes"
+    },
+    {
+      "slug": "inhame",
+      "nomes": {
+        "pt": "Inhame",
+        "en": "Yam",
+        "es": "Ñame"
+      },
+      "categoria_codigo": "RAI",
+      "categoria": "Raízes e tubérculos",
+      "subcategoria": "raízes e tubérculos",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Legumes e raízes"
+    },
+    {
+      "slug": "jilo",
+      "nomes": {
+        "pt": "Jiló",
+        "en": "Scarlet eggplant",
+        "es": "Berenjena escarlata"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "legumes",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Legumes e raízes"
+    },
+    {
+      "slug": "mandioca",
+      "nomes": {
+        "pt": "Mandioca",
+        "en": "Cassava",
+        "es": "Yuca"
+      },
+      "categoria_codigo": "RAI",
+      "categoria": "Raízes e tubérculos",
+      "subcategoria": "raízes e tubérculos",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": true,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Legumes e raízes"
+    },
+    {
+      "slug": "mandioquinha",
+      "nomes": {
+        "pt": "Mandioquinha",
+        "en": "Arracacha",
+        "es": "Arracacha"
+      },
+      "categoria_codigo": "RAI",
+      "categoria": "Raízes e tubérculos",
+      "subcategoria": "raízes e tubérculos",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Legumes e raízes"
+    },
+    {
+      "slug": "milho-verde",
+      "nomes": {
+        "pt": "Milho verde",
+        "en": "Fresh corn",
+        "es": "Maíz tierno"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "legumes",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Legumes e raízes"
+    },
+    {
+      "slug": "pimentao-verde",
+      "nomes": {
+        "pt": "Pimentão verde",
+        "en": "Green bell pepper",
+        "es": "Pimiento verde"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "legumes",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Legumes e raízes"
+    },
+    {
+      "slug": "quiabo",
+      "nomes": {
+        "pt": "Quiabo",
+        "en": "Okra",
+        "es": "Quimbombó"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "legumes",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Legumes e raízes"
+    },
+    {
+      "slug": "vagem",
+      "nomes": {
+        "pt": "Vagem",
+        "en": "Green beans",
+        "es": "Judías verdes"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "legumes",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Legumes e raízes"
+    },
+    {
+      "slug": "brocolis",
+      "nomes": {
+        "pt": "Brócolis",
+        "en": "Broccoli",
+        "es": "Brócoli"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "verduras e flores",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Folhas e flores"
+    },
+    {
+      "slug": "couve",
+      "nomes": {
+        "pt": "Couve",
+        "en": "Collard greens",
+        "es": "Berza"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "verduras e flores",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Folhas e flores"
+    },
+    {
+      "slug": "couve-flor",
+      "nomes": {
+        "pt": "Couve-flor",
+        "en": "Cauliflower",
+        "es": "Coliflor"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "verduras e flores",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Folhas e flores"
+    },
+    {
+      "slug": "repolho",
+      "nomes": {
+        "pt": "Repolho",
+        "en": "Cabbage",
+        "es": "Repollo"
+      },
+      "categoria_codigo": "HOR",
+      "categoria": "Hortifruti",
+      "subcategoria": "verduras e flores",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Folhas e flores"
+    },
+    {
+      "slug": "arroz",
+      "nomes": {
+        "pt": "Arroz",
+        "en": "Rice",
+        "es": "Arroz"
+      },
+      "categoria_codigo": "GRA",
+      "categoria": "Grãos e cereais",
+      "subcategoria": "cereais e leguminosas de grão",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": true,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Grãos e café"
+    },
+    {
+      "slug": "feijao",
+      "nomes": {
+        "pt": "Feijão",
+        "en": "Beans",
+        "es": "Frijol"
+      },
+      "categoria_codigo": "GRA",
+      "categoria": "Grãos e cereais",
+      "subcategoria": "cereais e leguminosas de grão",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": true,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Grãos e café"
+    },
+    {
+      "slug": "cafe",
+      "nomes": {
+        "pt": "Café",
+        "en": "Coffee",
+        "es": "Café"
+      },
+      "categoria_codigo": "GRA",
+      "categoria": "Grãos e cereais",
+      "subcategoria": "grãos especiais",
+      "unidade_canonica": "kg",
+      "status_cotacao": "bolsa_nacional",
+      "bolsa_referencia": "B3 (café arábica) e ICE (arábica/robusta)",
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Grãos e café"
+    },
+    {
+      "slug": "milho",
+      "nomes": {
+        "pt": "Milho",
+        "en": "Corn",
+        "es": "Maíz"
+      },
+      "categoria_codigo": "GRA",
+      "categoria": "Grãos e cereais",
+      "subcategoria": "cereais",
+      "unidade_canonica": "kg",
+      "status_cotacao": "bolsa_nacional",
+      "bolsa_referencia": "B3 (milho) e CME",
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Grãos e café"
+    },
+    {
+      "slug": "soja",
+      "nomes": {
+        "pt": "Soja",
+        "en": "Soybeans",
+        "es": "Soja"
+      },
+      "categoria_codigo": "GRA",
+      "categoria": "Grãos e cereais",
+      "subcategoria": "leguminosas de grão",
+      "unidade_canonica": "kg",
+      "status_cotacao": "bolsa_nacional",
+      "bolsa_referencia": "B3/CME (soja)",
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Grãos e café"
+    },
+    {
+      "slug": "trigo",
+      "nomes": {
+        "pt": "Trigo",
+        "en": "Wheat",
+        "es": "Trigo"
+      },
+      "categoria_codigo": "GRA",
+      "categoria": "Grãos e cereais",
+      "subcategoria": "cereais",
+      "unidade_canonica": "kg",
+      "status_cotacao": "bolsa_internacional",
+      "bolsa_referencia": "CME",
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Grãos e café"
+    },
+    {
+      "slug": "amendoim",
+      "nomes": {
+        "pt": "Amendoim",
+        "en": "Peanuts",
+        "es": "Maní"
+      },
+      "categoria_codigo": "GRA",
+      "categoria": "Grãos e cereais",
+      "subcategoria": "cereais e leguminosas de grão",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Grãos e café"
+    },
+    {
+      "slug": "aveia",
+      "nomes": {
+        "pt": "Aveia",
+        "en": "Oats",
+        "es": "Avena"
+      },
+      "categoria_codigo": "GRA",
+      "categoria": "Grãos e cereais",
+      "subcategoria": "cereais",
+      "unidade_canonica": "kg",
+      "status_cotacao": "bolsa_internacional",
+      "bolsa_referencia": "CME",
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Grãos e café"
+    },
+    {
+      "slug": "canola",
+      "nomes": {
+        "pt": "Canola",
+        "en": "Canola",
+        "es": "Canola"
+      },
+      "categoria_codigo": "GRA",
+      "categoria": "Grãos e cereais",
+      "subcategoria": "oleaginosas de grão",
+      "unidade_canonica": "kg",
+      "status_cotacao": "bolsa_internacional",
+      "bolsa_referencia": "ICE Futures Canada (canola)",
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Grãos e café"
+    },
+    {
+      "slug": "centeio",
+      "nomes": {
+        "pt": "Centeio",
+        "en": "Rye",
+        "es": "Centeno"
+      },
+      "categoria_codigo": "GRA",
+      "categoria": "Grãos e cereais",
+      "subcategoria": "cereais e leguminosas de grão",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Grãos e café"
+    },
+    {
+      "slug": "cevada",
+      "nomes": {
+        "pt": "Cevada",
+        "en": "Barley",
+        "es": "Cebada"
+      },
+      "categoria_codigo": "GRA",
+      "categoria": "Grãos e cereais",
+      "subcategoria": "cereais",
+      "unidade_canonica": "kg",
+      "status_cotacao": "bolsa_internacional",
+      "bolsa_referencia": "bolsas internacionais (cevada malteira)",
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Grãos e café"
+    },
+    {
+      "slug": "girassol",
+      "nomes": {
+        "pt": "Girassol",
+        "en": "Sunflower",
+        "es": "Girasol"
+      },
+      "categoria_codigo": "GRA",
+      "categoria": "Grãos e cereais",
+      "subcategoria": "oleaginosas de grão",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Grãos e café"
+    },
+    {
+      "slug": "sorgo",
+      "nomes": {
+        "pt": "Sorgo",
+        "en": "Sorghum",
+        "es": "Sorgo"
+      },
+      "categoria_codigo": "GRA",
+      "categoria": "Grãos e cereais",
+      "subcategoria": "cereais e leguminosas de grão",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Grãos e café"
+    },
+    {
+      "slug": "triticale",
+      "nomes": {
+        "pt": "Triticale",
+        "en": "Triticale",
+        "es": "Triticale"
+      },
+      "categoria_codigo": "GRA",
+      "categoria": "Grãos e cereais",
+      "subcategoria": "cereais e leguminosas de grão",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Grãos e café"
+    },
+    {
+      "slug": "algodao",
+      "nomes": {
+        "pt": "Algodão",
+        "en": "Cotton",
+        "es": "Algodón"
+      },
+      "categoria_codigo": "EXT",
+      "categoria": "Extrativismo e floresta",
+      "subcategoria": "culturas industriais e florestais",
+      "unidade_canonica": "kg",
+      "status_cotacao": "bolsa_internacional",
+      "bolsa_referencia": "ICE (algodão)",
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Culturas industriais e forrageiras"
+    },
+    {
+      "slug": "cana",
+      "nomes": {
+        "pt": "Cana-de-açúcar",
+        "en": "Sugarcane",
+        "es": "Caña de azúcar"
+      },
+      "categoria_codigo": "EXT",
+      "categoria": "Extrativismo e floresta",
+      "subcategoria": "culturas industriais e florestais",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [
+        "cana-de-açúcar",
+        "Cana"
+      ],
+      "categoria_original_fonte": "Culturas industriais e forrageiras"
+    },
+    {
+      "slug": "cacau",
+      "nomes": {
+        "pt": "Cacau",
+        "en": "Cocoa",
+        "es": "Cacao"
+      },
+      "categoria_codigo": "EXT",
+      "categoria": "Extrativismo e floresta",
+      "subcategoria": "cultivos perenes agroflorestais",
+      "unidade_canonica": "kg",
+      "status_cotacao": "bolsa_internacional",
+      "bolsa_referencia": "ICE Nova York/Londres (cacau)",
+      "cesta_indice": true,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Culturas industriais e forrageiras"
+    },
+    {
+      "slug": "tomate-industrial",
+      "nomes": {
+        "pt": "Tomate industrial",
+        "en": "Processing tomato",
+        "es": "Tomate industrial"
+      },
+      "categoria_codigo": "DER",
+      "categoria": "Processados e derivados",
+      "subcategoria": "polpas, concentrados e industriais",
+      "unidade_canonica": "kg",
+      "status_cotacao": "sem_mercado_formal",
+      "bolsa_referencia": null,
+      "cesta_indice": true,
+      "foco": false,
+      "derivado_de": "tomate",
+      "aliases": [],
+      "categoria_original_fonte": "Culturas industriais e forrageiras"
+    },
+    {
+      "slug": "erva-mate",
+      "nomes": {
+        "pt": "Erva-mate",
+        "en": "Yerba mate",
+        "es": "Yerba mate"
+      },
+      "categoria_codigo": "EXT",
+      "categoria": "Extrativismo e floresta",
+      "subcategoria": "culturas industriais e florestais",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Culturas industriais e forrageiras"
+    },
+    {
+      "slug": "dende",
+      "nomes": {
+        "pt": "Dendê",
+        "en": "Oil palm",
+        "es": "Palma aceitera"
+      },
+      "categoria_codigo": "EXT",
+      "categoria": "Extrativismo e floresta",
+      "subcategoria": "culturas industriais e florestais",
+      "unidade_canonica": "kg",
+      "status_cotacao": "bolsa_internacional",
+      "bolsa_referencia": "Bursa Malaysia (óleo de palma) — referência do derivado",
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Culturas industriais e forrageiras"
+    },
+    {
+      "slug": "mamona",
+      "nomes": {
+        "pt": "Mamona",
+        "en": "Castor bean",
+        "es": "Ricino"
+      },
+      "categoria_codigo": "EXT",
+      "categoria": "Extrativismo e floresta",
+      "subcategoria": "culturas industriais e florestais",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Culturas industriais e forrageiras"
+    },
+    {
+      "slug": "azevem",
+      "nomes": {
+        "pt": "Azevém",
+        "en": "Ryegrass",
+        "es": "Raigrás"
+      },
+      "categoria_codigo": "EXT",
+      "categoria": "Extrativismo e floresta",
+      "subcategoria": "culturas industriais e florestais",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Culturas industriais e forrageiras"
+    },
+    {
+      "slug": "fecula-de-mandioca",
+      "nomes": {
+        "pt": "Fécula de mandioca",
+        "en": "Cassava starch",
+        "es": "Fécula de yuca"
+      },
+      "categoria_codigo": "DER",
+      "categoria": "Processados e derivados",
+      "subcategoria": "féculas e farinhas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": true,
+      "foco": false,
+      "derivado_de": "mandioca",
+      "aliases": [
+        "fécula"
+      ],
+      "categoria_original_fonte": "Agroindústria"
+    },
+    {
+      "slug": "farinha-de-mandioca",
+      "nomes": {
+        "pt": "Farinha de mandioca",
+        "en": "Cassava flour",
+        "es": "Harina de yuca"
+      },
+      "categoria_codigo": "DER",
+      "categoria": "Processados e derivados",
+      "subcategoria": "féculas e farinhas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": "mandioca",
+      "aliases": [],
+      "categoria_original_fonte": "Agroindústria"
+    },
+    {
+      "slug": "farelo-de-soja",
+      "nomes": {
+        "pt": "Farelo de soja",
+        "en": "Soybean meal",
+        "es": "Harina de soja"
+      },
+      "categoria_codigo": "DER",
+      "categoria": "Processados e derivados",
+      "subcategoria": "farelos",
+      "unidade_canonica": "kg",
+      "status_cotacao": "bolsa_internacional",
+      "bolsa_referencia": "CME (farelo de soja)",
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": "soja",
+      "aliases": [],
+      "categoria_original_fonte": "Agroindústria"
+    },
+    {
+      "slug": "oleo-de-soja",
+      "nomes": {
+        "pt": "Óleo de soja",
+        "en": "Soybean oil",
+        "es": "Aceite de soja"
+      },
+      "categoria_codigo": "DER",
+      "categoria": "Processados e derivados",
+      "subcategoria": "óleos",
+      "unidade_canonica": "litro",
+      "status_cotacao": "bolsa_internacional",
+      "bolsa_referencia": "CME (óleo de soja)",
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": "soja",
+      "aliases": [],
+      "categoria_original_fonte": "Agroindústria"
+    },
+    {
+      "slug": "acucar",
+      "nomes": {
+        "pt": "Açúcar",
+        "en": "Sugar",
+        "es": "Azúcar"
+      },
+      "categoria_codigo": "DER",
+      "categoria": "Processados e derivados",
+      "subcategoria": "açúcar",
+      "unidade_canonica": "kg",
+      "status_cotacao": "bolsa_internacional",
+      "bolsa_referencia": "ICE (açúcar) e B3",
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": "cana",
+      "aliases": [],
+      "categoria_original_fonte": "Agroindústria"
+    },
+    {
+      "slug": "etanol",
+      "nomes": {
+        "pt": "Etanol",
+        "en": "Ethanol",
+        "es": "Etanol"
+      },
+      "categoria_codigo": "DER",
+      "categoria": "Processados e derivados",
+      "subcategoria": "biocombustíveis",
+      "unidade_canonica": "litro",
+      "status_cotacao": "bolsa_nacional",
+      "bolsa_referencia": "B3 (etanol hidratado)",
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": "cana",
+      "aliases": [],
+      "categoria_original_fonte": "Agroindústria"
+    },
+    {
+      "slug": "aves",
+      "nomes": {
+        "pt": "Aves",
+        "en": "Poultry",
+        "es": "Aves"
+      },
+      "categoria_codigo": "PRO",
+      "categoria": "Proteínas, leite e ovos",
+      "subcategoria": "carnes",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Pecuária e aves"
+    },
+    {
+      "slug": "bovinos",
+      "nomes": {
+        "pt": "Bovinos",
+        "en": "Cattle",
+        "es": "Bovinos"
+      },
+      "categoria_codigo": "PRO",
+      "categoria": "Proteínas, leite e ovos",
+      "subcategoria": "pecuária (animal vivo)",
+      "unidade_canonica": "cabeça",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Pecuária e aves"
+    },
+    {
+      "slug": "bubalinos",
+      "nomes": {
+        "pt": "Bubalinos",
+        "en": "Water buffalo",
+        "es": "Búfalos"
+      },
+      "categoria_codigo": "PRO",
+      "categoria": "Proteínas, leite e ovos",
+      "subcategoria": "pecuária (animal vivo)",
+      "unidade_canonica": "cabeça",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Pecuária e aves"
+    },
+    {
+      "slug": "caprinos",
+      "nomes": {
+        "pt": "Caprinos",
+        "en": "Goats",
+        "es": "Caprinos"
+      },
+      "categoria_codigo": "PRO",
+      "categoria": "Proteínas, leite e ovos",
+      "subcategoria": "pecuária (animal vivo)",
+      "unidade_canonica": "cabeça",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Pecuária e aves"
+    },
+    {
+      "slug": "ovinos",
+      "nomes": {
+        "pt": "Ovinos",
+        "en": "Sheep",
+        "es": "Ovinos"
+      },
+      "categoria_codigo": "PRO",
+      "categoria": "Proteínas, leite e ovos",
+      "subcategoria": "pecuária (animal vivo)",
+      "unidade_canonica": "cabeça",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Pecuária e aves"
+    },
+    {
+      "slug": "suinos",
+      "nomes": {
+        "pt": "Suínos",
+        "en": "Swine",
+        "es": "Porcinos"
+      },
+      "categoria_codigo": "PRO",
+      "categoria": "Proteínas, leite e ovos",
+      "subcategoria": "carnes",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Pecuária e aves"
+    },
+    {
+      "slug": "boi-gordo",
+      "nomes": {
+        "pt": "Boi gordo",
+        "en": "Finished cattle",
+        "es": "Novillo gordo"
+      },
+      "categoria_codigo": "PRO",
+      "categoria": "Proteínas, leite e ovos",
+      "subcategoria": "pecuária (animal vivo)",
+      "unidade_canonica": "arroba (15 kg)",
+      "status_cotacao": "bolsa_nacional",
+      "bolsa_referencia": "B3 (boi gordo)",
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [
+        "boi"
+      ],
+      "categoria_original_fonte": "Pecuária e aves"
+    },
+    {
+      "slug": "bezerro",
+      "nomes": {
+        "pt": "Bezerro",
+        "en": "Calf",
+        "es": "Ternero"
+      },
+      "categoria_codigo": "PRO",
+      "categoria": "Proteínas, leite e ovos",
+      "subcategoria": "pecuária (animal vivo)",
+      "unidade_canonica": "cabeça",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Pecuária e aves"
+    },
+    {
+      "slug": "frango",
+      "nomes": {
+        "pt": "Frango",
+        "en": "Chicken",
+        "es": "Pollo"
+      },
+      "categoria_codigo": "PRO",
+      "categoria": "Proteínas, leite e ovos",
+      "subcategoria": "carnes",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Pecuária e aves"
+    },
+    {
+      "slug": "leite",
+      "nomes": {
+        "pt": "Leite",
+        "en": "Milk",
+        "es": "Leche"
+      },
+      "categoria_codigo": "PRO",
+      "categoria": "Proteínas, leite e ovos",
+      "subcategoria": "leite e derivados frescos",
+      "unidade_canonica": "litro",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": true,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [
+        "leite cru"
+      ],
+      "categoria_original_fonte": "Leite, ovos e mel"
+    },
+    {
+      "slug": "ovos",
+      "nomes": {
+        "pt": "Ovos",
+        "en": "Eggs",
+        "es": "Huevos"
+      },
+      "categoria_codigo": "PRO",
+      "categoria": "Proteínas, leite e ovos",
+      "subcategoria": "ovos",
+      "unidade_canonica": "dúzia",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": true,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [
+        "ovo"
+      ],
+      "categoria_original_fonte": "Leite, ovos e mel"
+    },
+    {
+      "slug": "mel",
+      "nomes": {
+        "pt": "Mel",
+        "en": "Honey",
+        "es": "Miel"
+      },
+      "categoria_codigo": "PRO",
+      "categoria": "Proteínas, leite e ovos",
+      "subcategoria": "mel e produtos apícolas",
+      "unidade_canonica": "kg",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Leite, ovos e mel"
+    },
+    {
+      "slug": "fertilizantes",
+      "nomes": {
+        "pt": "Fertilizantes",
+        "en": "Fertilizers",
+        "es": "Fertilizantes"
+      },
+      "categoria_codigo": "DER",
+      "categoria": "Processados e derivados",
+      "subcategoria": "insumos",
+      "unidade_canonica": "tonelada",
+      "status_cotacao": "so_mercado_fisico",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Insumos"
+    },
+    {
+      "slug": "sementes",
+      "nomes": {
+        "pt": "Sementes",
+        "en": "Seeds",
+        "es": "Semillas"
+      },
+      "categoria_codigo": "DER",
+      "categoria": "Processados e derivados",
+      "subcategoria": "insumos",
+      "unidade_canonica": "unidade",
+      "status_cotacao": "sem_mercado_formal",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [],
+      "categoria_original_fonte": "Insumos"
+    },
+    {
+      "slug": "biologicos",
+      "nomes": {
+        "pt": "Insumos biológicos",
+        "en": "Biological inputs",
+        "es": "Insumos biológicos"
+      },
+      "categoria_codigo": "DER",
+      "categoria": "Processados e derivados",
+      "subcategoria": "insumos",
+      "unidade_canonica": "unidade",
+      "status_cotacao": "sem_mercado_formal",
+      "bolsa_referencia": null,
+      "cesta_indice": false,
+      "foco": false,
+      "derivado_de": null,
+      "aliases": [
+        "Biológicos"
+      ],
+      "categoria_original_fonte": "Insumos"
+    }
+  ]
+}

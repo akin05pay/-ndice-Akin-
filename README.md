@@ -12,6 +12,7 @@ Repositório de discussão e construção da metodologia do **Índice AKIN** —
 
 - [`docs/sintese-textos-indice-akin.md`](docs/sintese-textos-indice-akin.md) — síntese dos textos de metodologia: o que já está definido, o que falta decidir e a proposta de caminho em degraus.
 - [`docs/taxonomia-e-modelo-de-dados.md`](docs/taxonomia-e-modelo-de-dados.md) — taxonomia de todos os produtos (região, praça, tipo, status de cotação em bolsa) e modelo de dados da célula produto × praça.
+- [`docs/cadastro-mestre.md`](docs/cadastro-mestre.md) — o cadastro-mestre dos 92 produtos: origem, classificação, contagens, cesta e foco, lacunas e como adicionar produto novo. Dados em [`data/produtos.json`](data/produtos.json) (schema em [`data/produtos.schema.json`](data/produtos.schema.json)); confira com `python3 scripts/validar_cadastro.py`.
 
 ## Perguntas abertas
 
