@@ -1,0 +1,27 @@
+# Índice AKIN
+
+Repositório de discussão e construção da metodologia do **Índice AKIN** — referência brasileira de preços de alimentos reais fora da bolsa, a partir do preço da realidade do agricultor: produto, praça, qualidade, unidade e evidência.
+
+## Estado
+
+- **Fase experimental.** Tese e fórmula estão nos textos de metodologia (Documento 0.1 e Nota Técnica 0.2); ainda não há preço validado nem série oficial publicada.
+- O que falta é dado primário com dono, praça e prova: rede de informantes, coleta auditável e cálculo reproduzível.
+- Este repositório nasce em 26/12/2026, do zero, para discutir metodologia antes de código — e depois virar a casa da coleta, do cálculo e da publicação.
+
+## Comece por aqui
+
+- [`docs/sintese-textos-indice-akin.md`](docs/sintese-textos-indice-akin.md) — síntese dos textos de metodologia: o que já está definido, o que falta decidir e a proposta de caminho em degraus.
+
+## Perguntas abertas
+
+1. Frequência: índice mensal (textos atuais) e série diária para a mesa de trade desde já?
+2. Primeiro produto e praça para validar a coleta — e o açaí entra na cesta?
+3. Série de observação com fonte pública, rotulada como não-oficial, enquanto a rede de informantes nasce?
+4. Separação entre quem calcula o índice e quem opera marketplace e mesa de trade.
+
+## Princípios
+
+- Negócio comprovado vale mais que oferta; oferta firme vale mais que opinião.
+- Sem amostra mínima, sem preço: suspender é melhor que inventar.
+- Metodologia pública, cálculo reproduzível, correções com trilha.
+- Documento confidencial, dado pessoal de informante e prova comercial não entram neste repositório público.
