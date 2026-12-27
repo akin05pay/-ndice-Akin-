@@ -11,6 +11,7 @@ Repositório de discussão e construção da metodologia do **Índice AKIN** —
 ## Comece por aqui
 
 - [`docs/sintese-textos-indice-akin.md`](docs/sintese-textos-indice-akin.md) — síntese dos textos de metodologia: o que já está definido, o que falta decidir e a proposta de caminho em degraus.
+- [`docs/taxonomia-e-modelo-de-dados.md`](docs/taxonomia-e-modelo-de-dados.md) — taxonomia de todos os produtos (região, praça, tipo, status de cotação em bolsa) e modelo de dados da célula produto × praça.
 
 ## Perguntas abertas
 
